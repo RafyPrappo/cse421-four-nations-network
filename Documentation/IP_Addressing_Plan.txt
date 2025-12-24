@@ -1,0 +1,17 @@
+IP ADDRESSING PLAN
+
+Main Network: 192.168.0.0/20
+
+Nations:
+- Aeris: 192.168.0.0/21 (Gateway: 192.168.0.1)
+- Terranova: 192.168.8.0/21 (Gateway: 192.168.8.1)
+- Pyron: 192.168.16.0/22 (Gateway: 192.168.16.1)
+- Tundra: 192.168.20.0/23 (Gateways: 192.168.20.1, 192.168.20.2)
+- Umbra: 192.168.22.0/26 (Gateway: 192.168.22.1)
+
+Servers:
+- Aeris-WebDNS: 192.168.0.10
+- Pyron-Email: 192.168.16.10
+- Pyron-DHCP: 192.168.16.20
+- Terranova-Email: 192.168.8.10
+- Terranova-DHCP: 192.168.8.20
