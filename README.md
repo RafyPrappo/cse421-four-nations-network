@@ -12,5 +12,5 @@ Network design for Eldoria's four nations (Aeris, Pyron, Tundra, Terranova) with
 - `PacketTracer-Files/Four_Nations_Complete_Topology.pkt` - Main Packet Tracer file
 
 ## How to Use
-1. Clone repository: `git clone [repo-url]`
+1. Clone repository: `git clone https://github.com/RafyPrappo/cse421-four-nations-network/tree/main`
 2. Open .pkt file in Cisco Packet Tracer 8.x
